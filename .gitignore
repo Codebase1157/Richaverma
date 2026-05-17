@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch
+*.pt
+*.pth
+checkpoints/*.pt
+checkpoints/*.pth
+
+# Data (never commit raw or processed corpora)
+data/raw/
+data/processed/
+data/interim/
+*.parquet
+*.csv
+
+# Results
+results/
+logs/
+runs/
+wandb/
+mlruns/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IBM Qiskit
+qiskit.log
+.qiskit/
+
+# Distributed training
+*.profile
+*.json.gz

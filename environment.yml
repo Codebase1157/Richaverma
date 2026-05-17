@@ -1,0 +1,11 @@
+name: qsafenet
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+dependencies:
+  - python=3.10
+  - pip
+  - openjdk=17           # for PySpark
+  - pip:
+    - -r requirements.txt
